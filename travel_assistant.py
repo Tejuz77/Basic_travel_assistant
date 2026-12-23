@@ -19,6 +19,7 @@ if not api_key:
     st.error(
         "API key not found"
     )
+    st.stop()
 
 client = Groq(api_key=api_key)
 
@@ -99,4 +100,4 @@ if user_input:
 if st.button("Clear Chat"):
     st.session_state.messages = []
     st.rerun()
-    
+
